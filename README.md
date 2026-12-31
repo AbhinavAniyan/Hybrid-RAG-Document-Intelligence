@@ -20,6 +20,13 @@ An AI-powered document question-answering system that uses Hybrid Retrieval-Augm
 ### Tech Stack
 Python · FastAPI · PostgreSQL · Neon · pgvector · Cloudflare Workers AI · BM25 · PyMuPDF
 
+
+### Live Deployment
+
+- **Live API:** https://hybrid-rag-api-abhinav.vercel.app/
+- **API Documentation (Swagger):** https://hybrid-rag-api-abhinav.vercel.app/docs
+- **GitHub Repository:** https://github.com/AbhinavAniyan/Hybrid-RAG-Document-Intelligence
+
 ### API Endpoints
 
 | Method | Endpoint | Description |
@@ -27,6 +34,7 @@ Python · FastAPI · PostgreSQL · Neon · pgvector · Cloudflare Workers AI · 
 | GET | `/health` | Health check |
 | POST | `/upload-pdf` | Upload and process PDF |
 | POST | `/ask` | Ask questions about documents |
+
 
 ### Run Locally
 
