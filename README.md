@@ -4,8 +4,7 @@ An AI-powered document question-answering system that uses Hybrid Retrieval-Augm
 
 ### Live Deployment
 
-- **Live API:** https://hybrid-rag-api-abhinav.vercel.app/
-- **Swagger Documentation:** https://hybrid-rag-api-abhinav.vercel.app/docs
+- **Live Demo::** https://hybrid-rag-api-abhinav.vercel.app/docs
 
 ### Key Features
 - PDF text extraction and chunking
